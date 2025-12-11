@@ -1,0 +1,30 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ
+/.idea/
+/*.iml
+
+# Eclipse STS
+/.metadata/
+/*.classpath
+/*.project
+/*.settings/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+*.env
+.env
+
+# Spring Boot
+application-*.properties
